@@ -1,0 +1,131 @@
+// .dashboard {
+//   display: flex;
+//   height: 100vh;
+// }
+
+// .sidebar {
+//   width: 220px;
+//   background-color: #34495e;
+//   padding: 1rem;
+//   color: white;
+// }
+
+// .sidebar ul {
+//   list-style-type: none;
+//   padding: 0;
+// }
+
+// .sidebar li {
+//   margin: 1rem 0;
+// }
+
+// .sidebar a {
+//   color: white;
+//   text-decoration: none;
+// }
+
+// .sidebar a.active {
+//   font-weight: bold;
+//   text-decoration: underline;
+// }
+
+// .main-content {
+//   flex: 1;
+//   padding: 2rem;
+// }
+
+
+.dashboard {
+  display: flex;
+  height: 100vh;
+  background: #f9fafb; /* Light background */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: linear-gradient(135deg, #34495e 0%, #2c3e50 100%);
+  padding: 1.5rem 1rem;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 1rem;
+}
+
+.sidebar a {
+  display: block;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  color: #ecf0f1;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.1);
+  padding-left: 1.25rem;
+}
+
+.sidebar a.active {
+  background: #1abc9c;
+  color: white;
+  font-weight: 600;
+  box-shadow: inset 2px 0 0 #16a085;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+  background: #f9fafb;
+}
+
+.main-content h1,
+.main-content p {
+  margin: 0;
+  color: #2c3e50;
+}
+
+/* Responsive Sidebar */
+@media (max-width: 768px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 0.5rem;
+  }
+
+  .sidebar ul {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .sidebar li {
+    margin: 0;
+  }
+
+  .sidebar a {
+    white-space: nowrap;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.9rem;
+  }
+}
+
+
